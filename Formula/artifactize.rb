@@ -1,17 +1,17 @@
 class Artifactize < Formula
   desc "Declare and verify artifacts with reusable evidence"
   homepage "https://artifactize.dev"
-  version "0.22.0"
+  version "0.23.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/lhj6102/artifactize/releases/download/v0.22.0/artifactize-v0.22.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f2efe72a26610a2939f82fa3a4c16fbb0e1eddc7ce8c5804e095ce39067ea652"
+      url "https://github.com/lhj6102/artifactize/releases/download/v0.23.0/artifactize-v0.23.0-aarch64-apple-darwin.tar.gz"
+      sha256 "94549e546cd3080f99f01175adaafdc7a962a9a92d6604896d58ca5e36a126af"
     end
     on_intel do
-      url "https://github.com/lhj6102/artifactize/releases/download/v0.22.0/artifactize-v0.22.0-x86_64-apple-darwin.tar.gz"
-      sha256 "8bff53ae76a37abd863bb842f6cd9c838002606f3f558a87436a583a41d869a5"
+      url "https://github.com/lhj6102/artifactize/releases/download/v0.23.0/artifactize-v0.23.0-x86_64-apple-darwin.tar.gz"
+      sha256 "57efec3ef46e1677e3e0983b0a8adaf9f9f142551c9914923e9020423fed1091"
     end
   end
 
