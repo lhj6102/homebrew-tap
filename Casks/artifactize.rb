@@ -1,8 +1,8 @@
 cask "artifactize" do
-  version "0.34.0"
-  sha256 "5aff9dec3a940c88f5de1764d5f95487e1d7337bbd1e2097c5de400bc72d98f1"
+  version "0.34.1"
+  sha256 "6c245da0f9545e99051db514012d8e5d157ade31b8f2dc219f4bacd2db3f9c9a"
 
-  url "https://github.com/lhj6102/artifactize/releases/download/v0.34.0/artifactize-desktop-v#{version}-universal-apple-darwin.dmg"
+  url "https://github.com/lhj6102/artifactize/releases/download/v0.34.1/artifactize-desktop-v#{version}-universal-apple-darwin.dmg"
   name "Artifactize"
   desc "Declare and verify artifacts with reusable evidence"
   homepage "https://artifactize.dev/"
